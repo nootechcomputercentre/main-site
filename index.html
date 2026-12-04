@@ -485,72 +485,86 @@ Learn → Practice → Apply → Succeed</br>
         <button class="btn admin-only" id="edit-notice-btn">Add Notice</button>
       </aside>
     </main>
-<!Footer Starting>
-    <footer>
-	<h4><font color="navyblue">Contact Us</font> </h4>
-	<table>
-	<tr>
-	<td><font color="neonblue">Tel:</font></td>
-	<td><font color="neonblue">+91-9853895452</font></td>
-	<td> </td>
-	<td><font color="neonblue">mail:</font></td>
-	<td><font color="neonblue">nootechcomputercentre@gmail.com</font></td>
-	<td> </td>
-	<td>🌐</td>
-	<td><font color="neonblue">"https://nootechcomputercentre.github.io/main-site/"</font></td>
-	</tr>
-	</table>
-		
-		
-		<div class="modal" id="modal">
-    <div class="panel">
-      <h3 id="modal-title"></h3>
-      <form id="modal-form">
-        <label>Title<input type="text" id="m-title" required></label>
-        <label>Message<textarea id="m-msg"></textarea></label>
-        <label>Media<input type="file" id="m-media" accept="image/*,video/*"></label>
-        <div class="row-end" style="margin-top:12px">
-          <button type="button" class="btn" id="modal-cancel">Cancel</button>
-          <button type="submit" class="btn primary">Save</button>
+<!-- Footer: refreshed to match the supplied reference design -->
+    <footer class="ntc-footer">
+      <div class="ntc-footer-main">
+        <div class="ntc-footer-brand">
+          <a class="ntc-footer-logo" href="https://nootechcomputercentre.github.io/main-site/" aria-label="NOOTECH Online Exam home">
+            <img src="ntc/img/banners/logo.png" alt="NOOTECH Computer Centre logo">
+          </a>
+          <div class="ntc-footer-kicker">NOOTECH / LEARNING TODAY</div>
+          <div class="ntc-footer-heading">Leading <span>Tomorrow</span></div>
+          <p>Learn. Practice. Compete. A modern Responsive Webportal<br class="ntc-desktop-break"> POWERED BY NOOTECH COMPUTER CENTRE.</p>
         </div>
-      </form>
-    </div>
-  </div>
 
-  <!-- Admin Login Modal -->
-  <div class="modal" id="admin-login-modal">
-    <div class="panel">
-      <h3>Admin Login</h3>
-      <form id="admin-login-form">
-        <label>Enter PIN</label>
-        <input type="password" id="admin-pin" required>
-        <div class="row-end" style="margin-top:12px">
-          <button type="button" class="btn" id="admin-cancel">Cancel</button>
-          <button class="btn primary" type="submit">Login</button>
+        <nav class="ntc-footer-column" aria-label="Main site">
+          <h4>MAIN SITE</h4>
+          <a href="#home">⌂ Home</a>
+          <a href="#about">▣ About NOOTECH</a>
+          <a href="#courses">▤ Courses</a>
+          <a href="https://nootechcomputercentre.github.io/Apply/" target="_blank" rel="noopener">★ Admissions</a>
+        </nav>
+
+        <div class="ntc-footer-column">
+          <h4>CONTACT</h4>
+          <a href="tel:+919853895452">☎ Call Us</a>
+          <a href="mailto:nootechcomputercentre@gmail.com">✉ Email</a>
+          <a href="https://maps.google.com/?q=Ashoknagar+Athgarh+Cuttack+Odisha" target="_blank" rel="noopener">✦ Visit Us</a>
+          <a href="https://nootechcomputercentre.github.io/Contact" target="_blank" rel="noopener">▰ Contact Us</a>
         </div>
-      </form>
-    </div>
-  </div>
-		 <script src="ntc/js/app.js"></script>
 
-<!-- Footer Social Links and Copy write-->
+        <div class="ntc-footer-column ntc-footer-connect">
+          <h4>CONNECT</h4>
+          <div class="ntc-footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61567543754358" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+            <a href="https://instagram.com/nootechcomputercentre" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
+            <a href="https://www.threads.com/@nootechcomputercentre" target="_blank" rel="noopener" aria-label="Threads">◉</a>
+          </div>
+          <div class="ntc-footer-status"><span></span> NOOTECH ALL SYSTEMS OPERATIONAL</div>
+        </div>
+      </div>
 
-		<div class="footer">
-    &copy; 2026 Nootech Computer Centre. All rights reserved. | Empowering Digital Literacy
-    <div class="social-links">
-      <a href="https://www.facebook.com/profile.php?id=61567543754358" target="_blank" title="Facebook">
-        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
-      </a>
-      <a href="https://instagram.com/nootechcomputercentre" target="_blank" title="Instagram">
-        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
-      </a>
-		 <a href="https://www.threads.com/@nootechcomputercentre" target="_blank" title="Thread">
-       <img src="https://cdn-icons-png.flaticon.com/512/5968/5968830.png" alt="Threads">
-      </a>
-    </div>
-  </div>
-		
+      <div class="ntc-footer-bottom">
+        <span>© 2026 NOOTECH COMPUTER CENTRE. ALL RIGHTS RESERVED.</span>
+        <i>◆</i>
+        <span>ONLINE EXAMINATION SYSTEM</span>
+        <i>◆</i>
+        <span>Developed By Mr. SARBAJIT SENAPATI</span>
+      </div>
 
+      <!-- Existing application modals retained without functional changes -->
+      <div class="modal" id="modal">
+        <div class="panel">
+          <h3 id="modal-title"></h3>
+          <form id="modal-form">
+            <label>Title<input type="text" id="m-title" required></label>
+            <label>Message<textarea id="m-msg"></textarea></label>
+            <label>Media<input type="file" id="m-media" accept="image/*,video/*"></label>
+            <div class="row-end" style="margin-top:12px">
+              <button type="button" class="btn" id="modal-cancel">Cancel</button>
+              <button type="submit" class="btn primary">Save</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Admin Login Modal -->
+      <div class="modal" id="admin-login-modal">
+        <div class="panel">
+          <h3>Admin Login</h3>
+          <form id="admin-login-form">
+            <label>Enter PIN</label>
+            <input type="password" id="admin-pin" required>
+            <div class="row-end" style="margin-top:12px">
+              <button type="button" class="btn" id="admin-cancel">Cancel</button>
+              <button class="btn primary" type="submit">Login</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <script src="ntc/js/app.js"></script>
+    </footer>
 
 <!--Nootech  Botpress Webchat v3.7 -->
 <script src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
